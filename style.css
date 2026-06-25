@@ -1,0 +1,51 @@
+body {
+  font-family: sans-serif;
+  margin: 20px;
+}
+
+#layout {
+  display: flex;
+  gap: 20px;
+}
+
+#form-panel, #list-panel {
+  border: 1px solid #999;
+  padding: 10px;
+  flex: 1;
+}
+
+input[type="text"], textarea, select {
+  width: 95%;
+}
+
+.error {
+  color: red;
+  display: none;
+}
+
+.error.visible {
+  display: inline;
+}
+
+.prompt-card {
+  border: 1px solid #ccc;
+  padding: 8px;
+  margin-bottom: 10px;
+}
+
+.prompt-card pre {
+  white-space: pre-wrap;
+  background: #eee;
+  padding: 5px;
+}
+
+.version-row {
+  border-top: 1px dashed #ccc;
+  padding: 5px 0;
+}
+
+footer {
+  margin-top: 20px;
+  font-size: 0.9em;
+  color: #555;
+}

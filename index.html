@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Prompt Library</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Prompt Library</h1>
+<p>Save, review, and refine your prompt engineering snippets. Data stored locally in your browser.</p>
+
+<div id="layout">
+
+  <div id="form-panel">
+    <h2 id="form-title">Add a Prompt</h2>
+    <form id="prompt-form">
+      <label for="title-input">Title *</label><br>
+      <input type="text" id="title-input" placeholder="e.g. Summarize Research Paper"><br>
+      <span class="error" id="title-error">Title is required.</span>
+
+      <br><br>
+
+      <label for="content-input">Prompt *</label><br>
+      <textarea id="content-input" rows="8" placeholder="Enter your prompt text here..."></textarea><br>
+      <span class="error" id="content-error">Prompt content required.</span>
+
+      <br><br>
+
+      <label for="model-select">Model tested with</label><br>
+      <select id="model-select">
+        <option value="">-- select a model --</option>
+        <option value="GPT-4o">GPT-4o</option>
+        <option value="GPT-4">GPT-4</option>
+        <option value="GPT-3.5 Turbo">GPT-3.5 Turbo</option>
+        <option value="Claude Opus">Claude Opus</option>
+        <option value="Claude Sonnet">Claude Sonnet</option>
+        <option value="Claude Haiku">Claude Haiku</option>
+        <option value="Gemini Pro">Gemini Pro</option>
+        <option value="Gemini Flash">Gemini Flash</option>
+        <option value="Llama 3">Llama 3</option>
+        <option value="Mistral">Mistral</option>
+        <option value="Other">Other (specify)</option>
+      </select>
+      <br><br>
+      <input type="text" id="model-custom-input" placeholder="Enter custom model name" style="display:none;">
+
+      <br><br>
+
+      <button type="submit" id="save-btn">Save Prompt</button>
+      <button type="button" id="reset-btn">Reset</button>
+      <button type="button" id="cancel-edit-btn" style="display:none;">Cancel Edit</button>
+    </form>
+  </div>
+
+  <div id="list-panel">
+    <h2>Saved Prompts (<span id="prompt-count">0</span>)</h2>
+
+    <input type="text" id="search-input" placeholder="Search...">
+    <button type="button" id="export-btn">Export</button>
+    <button type="button" id="import-btn">Import</button>
+    <input type="file" id="import-file-input" accept="application/json" style="display:none;">
+
+    <div id="prompt-list">
+      <p id="empty-message">No prompts saved yet. Add your first prompt using the form on the left.</p>
+    </div>
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
